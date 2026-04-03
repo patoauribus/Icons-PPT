@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="icons-path" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 504">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #10172d;
+        stroke-linejoin: round;
+        stroke-width: 13px;
+      }
+    </style>
+  </defs>
+  <polyline class="cls-1" points="341.45 81.17 387 81.17 387 423.17 117 423.17 117 80.83 306 81.17"/>
+  <line class="cls-1" x1="152.45" y1="145.17" x2="251.93" y2="145.17"/>
+  <line class="cls-1" x1="152.45" y1="209.5" x2="341.45" y2="209.5"/>
+</svg>
